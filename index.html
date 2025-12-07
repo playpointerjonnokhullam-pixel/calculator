@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator for Spinning Mill</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color:#0f172a; color:#e2e8f0; font-family:sans-serif; padding:20px;">
+
+<h1 style="text-align:center; color:#38bdf8;">Calculator for Spinning Mill</h1>
+
+<div style="max-width:400px; margin:auto;">
+  <input type="number" id="v1" placeholder="Value 1" class="inputBox">
+  <input type="number" id="v2" placeholder="Value 2" class="inputBox">
+  <input type="number" id="v3" placeholder="Value 3" class="inputBox">
+  <input type="number" id="v4" placeholder="Value 4" class="inputBox">
+  <input type="number" id="v5" placeholder="Value 5" class="inputBox">
+
+  <button onclick="calculate()" style="background:#38bdf8; color:#0f172a; width:100%; padding:10px; margin-top:10px;">Calculate</button>
+
+  <p id="avg">Average: 0</p>
+  <p id="gpy">G.P.Y: 0</p>
+  <p id="cv">CV%: 0</p>
+
+  <p style="text-align:center; font-size:12px; font-style:italic; color:#94a3b8;">Developed by ArgonX</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
